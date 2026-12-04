@@ -561,6 +561,21 @@
       "answer": 1,
       "explain": "时间顺序能还原事实经过，也方便复查。",
       "relatedConceptId": "c11"
+    },
+    {
+      "id": "q_all",
+      "chapterId": "__all__",
+      "type": "single",
+      "question": "一名学生接到记过处分后第 12 天才准备申诉，最可能的结果是（ ）。",
+      "options": [
+        "学校必须受理",
+        "超过 10 日期限，可能不予受理",
+        "自动撤销处分",
+        "转为教育厅受理"
+      ],
+      "answer": 1,
+      "explain": "手册规定接到决定书之日起 10 日内提出书面申诉；逾期可能不予受理。",
+      "relatedConceptId": "c11"
     }
   ],
   "flashcards": [

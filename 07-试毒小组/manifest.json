@@ -494,6 +494,21 @@
       "answer": 3,
       "explain": "四步是危害识别、剂量反应、暴露评估、风险管理。",
       "relatedConceptId": "c09"
+    },
+    {
+      "id": "q_all",
+      "chapterId": "__all__",
+      "type": "single",
+      "question": "某食品检出微量防腐剂，判断是否安全最该看（ ）。",
+      "options": [
+        "检出即不安全",
+        "剂量、暴露量与限值",
+        "颜色是否正常",
+        "价格高低"
+      ],
+      "answer": 1,
+      "explain": "检出只说明仪器看到了；风险要看剂量、摄入量与标准限值。",
+      "relatedConceptId": "c09"
     }
   ],
   "flashcards": [

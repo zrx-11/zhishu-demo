@@ -524,6 +524,21 @@
       "answer": 0,
       "explain": "流感表面抗原漂移，旧疫苗识别率下降。",
       "relatedConceptId": "c03"
+    },
+    {
+      "id": "q_all",
+      "chapterId": "__all__",
+      "type": "single",
+      "question": "用抗生素治疗流感通常无效，最根本的原因是（ ）。",
+      "options": [
+        "剂量不够",
+        "流感由病毒引起，抗生素只针对细菌",
+        "抗生素过期",
+        "流感不是感染"
+      ],
+      "answer": 1,
+      "explain": "抗生素作用靶点是细菌结构或代谢，对病毒无效。",
+      "relatedConceptId": "c10"
     }
   ],
   "flashcards": [

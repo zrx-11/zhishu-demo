@@ -545,6 +545,21 @@
       "answer": 1,
       "explain": "x<1 时趋于 0，x=1 时恒为 1，所以极限不连续。",
       "relatedConceptId": "c10"
+    },
+    {
+      "id": "q_all",
+      "chapterId": "__all__",
+      "type": "single",
+      "question": "下列哪组结论最直接依赖实数完备性？",
+      "options": [
+        "集合的并交补运算",
+        "确界原理、单调有界、柯西列收敛",
+        "映射的单射与满射",
+        "群的单位元与逆元"
+      ],
+      "answer": 1,
+      "explain": "这三条都是完备性的等价表述，有理数系不满足。",
+      "relatedConceptId": "c06"
     }
   ],
   "flashcards": [

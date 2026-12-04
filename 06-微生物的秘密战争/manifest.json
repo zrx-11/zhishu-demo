@@ -1,0 +1,568 @@
+{
+  "slug": "microbe-secret-war",
+  "title": "微生物的秘密战争：身体里的攻防战",
+  "subtitle": "90 页图文书拆成五章，跟着病原体走一遍入侵路径",
+  "book": "《微生物的秘密战争》弗洛伦斯·皮诺 / 史蒂芬·契尔（90 页）",
+  "audience": "第一次系统接触病原体与免疫的初高中生、非医学专业读者",
+  "goal": "能沿“入侵—防御—耐药—治疗—疫苗”一条线解释常见感染",
+  "learningPath": [
+    {
+      "step": "01",
+      "title": "认部队",
+      "chapterIds": [
+        "ch01"
+      ],
+      "checkpoint": "能区分病毒、细菌、寄生虫的繁殖方式"
+    },
+    {
+      "step": "02",
+      "title": "走入侵路径",
+      "chapterIds": [
+        "ch02"
+      ],
+      "checkpoint": "能画出一种病原体的传播链"
+    },
+    {
+      "step": "03",
+      "title": "看免疫反应",
+      "chapterIds": [
+        "ch03"
+      ],
+      "checkpoint": "能解释发烧、抗体、记忆细胞各自的作用"
+    },
+    {
+      "step": "04",
+      "title": "理解耐药",
+      "chapterIds": [
+        "ch04"
+      ],
+      "checkpoint": "能用“筛选”而不是“学会”解释耐药"
+    },
+    {
+      "step": "05",
+      "title": "用对武器",
+      "chapterIds": [
+        "ch05"
+      ],
+      "checkpoint": "能说清抗生素、抗病毒药、疫苗的边界"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "三支部队：病毒、细菌、寄生虫",
+      "file": "chapters/ch01-ch01.md",
+      "difficulty": 1,
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）",
+        "page": "p15–33"
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "ch02",
+      "title": "入侵：入口、传播与定殖",
+      "file": "chapters/ch02-ch02.md",
+      "difficulty": 2,
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）",
+        "page": "p15–38"
+      },
+      "prerequisites": [
+        "ch01"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "防线：发烧、炎症与免疫",
+      "file": "chapters/ch03-ch03.md",
+      "difficulty": 2,
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）",
+        "page": "p39–56"
+      },
+      "prerequisites": [
+        "ch02"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "微生物的战术：变装、抵抗与流行病",
+      "file": "chapters/ch04-ch04.md",
+      "difficulty": 3,
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）",
+        "page": "p57–74"
+      },
+      "prerequisites": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "反击：抗生素、抗病毒药与疫苗",
+      "file": "chapters/ch05-ch05.md",
+      "difficulty": 2,
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）",
+        "page": "p75–88"
+      },
+      "prerequisites": [
+        "ch04"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c01",
+      "title": "微生物",
+      "file": "concepts/c01-c01.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c02",
+      "title": "病原体",
+      "file": "concepts/c02-c02.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c01"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c03",
+      "title": "病毒",
+      "file": "concepts/c03-c03.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c04",
+      "title": "细菌",
+      "file": "concepts/c04-c04.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c03"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c05",
+      "title": "寄生虫",
+      "file": "concepts/c05-c05.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c04"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c06",
+      "title": "传播链",
+      "file": "concepts/c06-c06.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c07",
+      "title": "先天免疫",
+      "file": "concepts/c07-c07.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c06"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c08",
+      "title": "适应性免疫",
+      "file": "concepts/c08-c08.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c07"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c09",
+      "title": "抗体",
+      "file": "concepts/c09-c09.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c08"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c10",
+      "title": "抗生素",
+      "file": "concepts/c10-c10.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c09"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c11",
+      "title": "耐药性",
+      "file": "concepts/c11-c11.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c10"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    },
+    {
+      "id": "c12",
+      "title": "疫苗",
+      "file": "concepts/c12-c12.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c11"
+      ],
+      "source": {
+        "file": "微生物的秘密战争（弗洛伦斯·皮诺 著 / 史蒂芬·契尔 绘，90 页）"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "病毒",
+      "def": "核酸 + 蛋白质外壳，必须进入活细胞才能复制。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "细菌",
+      "def": "单细胞原核生物，能自主代谢和分裂。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "寄生虫",
+      "def": "寄生于宿主获取营养的生物。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "传播链",
+      "def": "传染源、传播途径、易感人群三环节。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "先天免疫",
+      "def": "快速、非特异的防御系统。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "适应性免疫",
+      "def": "针对特定抗原的 T/B 细胞反应。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "抗体",
+      "def": "识别并结合特定抗原的蛋白质。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "抗生素",
+      "def": "抑制或杀死细菌的药物。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "耐药性",
+      "def": "药物压力下存活并繁殖的耐药群体。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "疫苗",
+      "def": "刺激免疫记忆、不引起严重疾病的生物制品。",
+      "chapterId": "ch05"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q01",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "病毒与细菌最关键的区别是（ ）。",
+      "options": [
+        "病毒更小",
+        "病毒必须进入活细胞才能复制",
+        "细菌没有 DNA",
+        "细菌都会致病"
+      ],
+      "answer": 1,
+      "explain": "大小只是表象；病毒不能自主复制才是核心区别。",
+      "relatedConceptId": "c03"
+    },
+    {
+      "id": "q02",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "下列哪类微生物能用抗生素治疗？",
+      "options": [
+        "病毒",
+        "细菌",
+        "寄生虫",
+        "真菌"
+      ],
+      "answer": 1,
+      "explain": "抗生素主要针对细菌；对病毒无效。",
+      "relatedConceptId": "c10"
+    },
+    {
+      "id": "q03",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "传播链不包括（ ）。",
+      "options": [
+        "传染源",
+        "传播途径",
+        "易感人群",
+        "宿主身高"
+      ],
+      "answer": 3,
+      "explain": "传播链三环节是传染源、途径、易感人群。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q04",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "蚊虫传播疾病，属于（ ）。",
+      "options": [
+        "空气传播",
+        "媒介传播",
+        "垂直传播",
+        "接触传播"
+      ],
+      "answer": 1,
+      "explain": "蚊、蜱、跳蚤是媒介。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q05",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "发烧在感染初期的主要意义是（ ）。",
+      "options": [
+        "免疫系统调兵的一部分",
+        "病毒在散热",
+        "细菌在繁殖",
+        "完全有害"
+      ],
+      "answer": 0,
+      "explain": "发热是免疫反应，但持续高热需要处理。",
+      "relatedConceptId": "c07"
+    },
+    {
+      "id": "q06",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "抗体主要由哪类细胞产生？",
+      "options": [
+        "红细胞",
+        "B 细胞",
+        "血小板",
+        "神经细胞"
+      ],
+      "answer": 1,
+      "explain": "B 细胞产生抗体；T 细胞负责细胞免疫。",
+      "relatedConceptId": "c09"
+    },
+    {
+      "id": "q07",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "耐药性产生的正确解释是（ ）。",
+      "options": [
+        "细菌主动学习",
+        "药物教会细菌",
+        "原本少数耐药个体被筛选存活",
+        "人体产生耐药"
+      ],
+      "answer": 2,
+      "explain": "耐药是群体筛选，不是个体学会。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q08",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "“症状好转就停药”会（ ）。",
+      "options": [
+        "减少耐药",
+        "可能留下耐药菌并继续繁殖",
+        "让病毒变异",
+        "提高免疫力"
+      ],
+      "answer": 1,
+      "explain": "疗程不足会筛选出更耐药的群体。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q09",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "抗生素对普通感冒通常无效，因为（ ）。",
+      "options": [
+        "感冒由病毒引起",
+        "剂量不够",
+        "感冒不是病",
+        "抗生素太贵"
+      ],
+      "answer": 0,
+      "explain": "普通感冒多为病毒，抗生素打不到病毒。",
+      "relatedConceptId": "c10"
+    },
+    {
+      "id": "q10",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "疫苗的核心作用是（ ）。",
+      "options": [
+        "直接杀死病原",
+        "让免疫系统产生记忆",
+        "替代抗生素",
+        "退烧"
+      ],
+      "answer": 1,
+      "explain": "疫苗不直接杀菌，而是训练免疫记忆。",
+      "relatedConceptId": "c12"
+    },
+    {
+      "id": "q11",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "肠道菌群与人的关系更准确的说法是（ ）。",
+      "options": [
+        "全部有害",
+        "全部有益",
+        "互利与机会性致病并存",
+        "与免疫无关"
+      ],
+      "answer": 2,
+      "explain": "菌群参与消化和免疫训练，但免疫力低下时也可能致病。",
+      "relatedConceptId": "c01"
+    },
+    {
+      "id": "q12",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "流感疫苗每年更新，主要因为（ ）。",
+      "options": [
+        "病毒抗原变异",
+        "疫苗会过期",
+        "病毒变大",
+        "抗生素失效"
+      ],
+      "answer": 0,
+      "explain": "流感表面抗原漂移，旧疫苗识别率下降。",
+      "relatedConceptId": "c03"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f01",
+      "chapterId": "ch01",
+      "front": "病毒为什么必须进细胞？",
+      "back": "它没有自主复制系统，只能借宿主机器。"
+    },
+    {
+      "id": "f02",
+      "chapterId": "ch02",
+      "front": "传播链三环节？",
+      "back": "传染源、传播途径、易感人群。"
+    },
+    {
+      "id": "f03",
+      "chapterId": "ch03",
+      "front": "先天免疫与适应性免疫？",
+      "back": "先天快而不特异；适应性慢但精准并有记忆。"
+    },
+    {
+      "id": "f04",
+      "chapterId": "ch04",
+      "front": "耐药是“学会”的吗？",
+      "back": "不是，是药物压力筛选出原本耐药的个体。"
+    },
+    {
+      "id": "f05",
+      "chapterId": "ch05",
+      "front": "抗生素与抗病毒药能互换吗？",
+      "back": "不能；抗生素对病毒无效。"
+    },
+    {
+      "id": "f06",
+      "chapterId": "ch05",
+      "front": "疫苗为什么不致病？",
+      "back": "用灭活/减毒/亚单位等抗原训练免疫，不造成完整感染。"
+    }
+  ],
+  "claims": []
+}

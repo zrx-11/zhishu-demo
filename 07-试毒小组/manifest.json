@@ -1,0 +1,538 @@
+{
+  "slug": "poison-squad",
+  "title": "试毒小组：食品安全监管是怎么被逼出来的",
+  "subtitle": "从掺假牛奶到《纯净食品法》，一条化学家的证据链",
+  "book": "《试毒小组》20 世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+  "audience": "食品、化学、公共卫生方向的学生与对监管史感兴趣的读者",
+  "goal": "能沿“掺假—检测—曝光—立法—风险评估”解释现代食品安全制度",
+  "learningPath": [
+    {
+      "step": "01",
+      "title": "看工业化的副作用",
+      "chapterIds": [
+        "ch01"
+      ],
+      "checkpoint": "能举出三种掺假手法及其动机"
+    },
+    {
+      "step": "02",
+      "title": "把质问变成检测",
+      "chapterIds": [
+        "ch02"
+      ],
+      "checkpoint": "能说出偏振光、显微、化学分析各查什么"
+    },
+    {
+      "step": "03",
+      "title": "理解试毒实验",
+      "chapterIds": [
+        "ch03"
+      ],
+      "checkpoint": "能同时说出它的贡献与伦理问题"
+    },
+    {
+      "step": "04",
+      "title": "看舆论与利益集团",
+      "chapterIds": [
+        "ch04"
+      ],
+      "checkpoint": "能解释《丛林》和“毒物托拉斯”如何推动/阻挡立法"
+    },
+    {
+      "step": "05",
+      "title": "进入现代风险评估",
+      "chapterIds": [
+        "ch05"
+      ],
+      "checkpoint": "能区分检出、超标与健康风险"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "化学荒漠：掺假不是传统，是工业",
+      "file": "chapters/ch01-ch01.md",
+      "difficulty": 1,
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+        "page": "p60–83"
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "ch02",
+      "title": "牛肉法庭与“里面有什么”",
+      "file": "chapters/ch02-ch02.md",
+      "difficulty": 2,
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+        "page": "p99–127"
+      },
+      "prerequisites": [
+        "ch01"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "试毒员：拿人做实验的边界",
+      "file": "chapters/ch03-ch03.md",
+      "difficulty": 2,
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+        "page": "p128–164"
+      },
+      "prerequisites": [
+        "ch02"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "《丛林》与毒物托拉斯",
+      "file": "chapters/ch04-ch04.md",
+      "difficulty": 3,
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+        "page": "p181–244"
+      },
+      "prerequisites": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "从《纯净食品法》到今天的风险评估",
+      "file": "chapters/ch05-ch05.md",
+      "difficulty": 2,
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）",
+        "page": "p301–320"
+      },
+      "prerequisites": [
+        "ch04"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c01",
+      "title": "掺假",
+      "file": "concepts/c01-c01.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c02",
+      "title": "防腐剂",
+      "file": "concepts/c02-c02.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c01"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c03",
+      "title": "食品化学",
+      "file": "concepts/c03-c03.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c04",
+      "title": "试毒员",
+      "file": "concepts/c04-c04.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c03"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c05",
+      "title": "化学局",
+      "file": "concepts/c05-c05.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c04"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c06",
+      "title": "牛肉法庭",
+      "file": "concepts/c06-c06.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c07",
+      "title": "毒物托拉斯",
+      "file": "concepts/c07-c07.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c06"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c08",
+      "title": "纯净食品法",
+      "file": "concepts/c08-c08.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c07"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c09",
+      "title": "风险沟通",
+      "file": "concepts/c09-c09.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c08"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    },
+    {
+      "id": "c10",
+      "title": "证据链",
+      "file": "concepts/c10-c10.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c09"
+      ],
+      "source": {
+        "file": "试毒小组：20世纪之交一位化学家全力以赴的食品安全征战（485 页）"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "掺假",
+      "def": "用廉价或有害物质替代、稀释、伪装食品成分。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "防腐剂",
+      "def": "抑制微生物、延长保质期的化学物质。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "食品化学",
+      "def": "用化学分析识别成分、掺假物与污染物。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "试毒员",
+      "def": "在监督下食用防腐剂并接受观察的志愿者。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "化学局",
+      "def": "美国农业部下属的化学分析机构。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "牛肉法庭",
+      "def": "公开检验掺假食品并质询的监管场景。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "毒物托拉斯",
+      "def": "书中对食品化学利益集团的称呼。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "纯净食品法",
+      "def": "1906 年美国《纯净食品和药品法》。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "ADI",
+      "def": "每日允许摄入量，通常由未观察到有害作用剂量除以安全系数得到。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "风险沟通",
+      "def": "把检测结果、剂量、暴露与健康风险讲清楚。",
+      "chapterId": "ch05"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q01",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "19 世纪牛奶掺假中，加熟石灰或白垩的主要目的是（ ）。",
+      "options": [
+        "增加营养",
+        "增白",
+        "防腐",
+        "调味"
+      ],
+      "answer": 1,
+      "explain": "脱脂掺水后液体发蓝，用白垩/熟石灰增白。",
+      "relatedConceptId": "c01"
+    },
+    {
+      "id": "q02",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "“蜂蜜”常被什么替代？",
+      "options": [
+        "玉米糖浆",
+        "牛奶",
+        "硼砂",
+        "明胶"
+      ],
+      "answer": 0,
+      "explain": "染色玉米糖浆是当时常见的假蜂蜜。",
+      "relatedConceptId": "c01"
+    },
+    {
+      "id": "q03",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "偏振光在食品检测中主要用来（ ）。",
+      "options": [
+        "测糖的种类",
+        "测细菌",
+        "测重量",
+        "测颜色"
+      ],
+      "answer": 0,
+      "explain": "不同糖的旋光性不同，可区分蔗糖与葡萄糖浆。",
+      "relatedConceptId": "c03"
+    },
+    {
+      "id": "q04",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "“牛肉法庭”的核心做法是（ ）。",
+      "options": [
+        "直接罚款",
+        "公开展示并检验可疑食品",
+        "关闭工厂",
+        "写匿名信"
+      ],
+      "answer": 1,
+      "explain": "把食品摆上桌、用检测数据说话。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q05",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "“试毒小组”的志愿者的主要作用是（ ）。",
+      "options": [
+        "品尝味道",
+        "观察防腐剂对人体的影响",
+        "生产食品",
+        "宣传广告"
+      ],
+      "answer": 1,
+      "explain": "他们按剂量食用添加剂，接受身体指标观察。",
+      "relatedConceptId": "c04"
+    },
+    {
+      "id": "q06",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "按今天的伦理标准，试毒实验最缺的是（ ）。",
+      "options": [
+        "数据",
+        "伦理审查与知情同意",
+        "化学试剂",
+        "媒体"
+      ],
+      "answer": 1,
+      "explain": "当时没有现代人体实验伦理制度。",
+      "relatedConceptId": "c04"
+    },
+    {
+      "id": "q07",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "《丛林》直接推动的法案是（ ）。",
+      "options": [
+        "《肉品检查法》",
+        "《教育法》",
+        "《交通法》",
+        "《税法》"
+      ],
+      "answer": 0,
+      "explain": "小说曝光肉联厂卫生，推动肉品检查立法。",
+      "relatedConceptId": "c07"
+    },
+    {
+      "id": "q08",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "“毒物托拉斯”在书里指（ ）。",
+      "options": [
+        "消费者组织",
+        "食品化学利益集团",
+        "大学实验室",
+        "报纸"
+      ],
+      "answer": 1,
+      "explain": "指生产添加剂、替代品并阻挡监管的利益集团。",
+      "relatedConceptId": "c07"
+    },
+    {
+      "id": "q09",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "1906 年《纯净食品和药品法》的核心禁止事项是（ ）。",
+      "options": [
+        "所有添加剂",
+        "掺假与误导标签",
+        "进口食品",
+        "手工制作"
+      ],
+      "answer": 1,
+      "explain": "它禁止掺假和误导性标签，但执法标准仍弱。",
+      "relatedConceptId": "c08"
+    },
+    {
+      "id": "q10",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "ADI 的计算通常用（ ）。",
+      "options": [
+        "最大致死量",
+        "未观察到有害作用剂量 / 安全系数",
+        "检测限",
+        "广告投入"
+      ],
+      "answer": 1,
+      "explain": "ADI 是每天可终身摄入而不明显增加风险的量。",
+      "relatedConceptId": "c09"
+    },
+    {
+      "id": "q11",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "“检出”与“超标”的关系是（ ）。",
+      "options": [
+        "完全一样",
+        "检出不等于超标，要看限值与暴露",
+        "检出一定有害",
+        "超标一定检出"
+      ],
+      "answer": 1,
+      "explain": "检出只说明仪器看到了，是否超标要看标准。",
+      "relatedConceptId": "c10"
+    },
+    {
+      "id": "q12",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "现代风险评估的四步不包括（ ）。",
+      "options": [
+        "危害识别",
+        "剂量反应",
+        "暴露评估",
+        "广告投放"
+      ],
+      "answer": 3,
+      "explain": "四步是危害识别、剂量反应、暴露评估、风险管理。",
+      "relatedConceptId": "c09"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f01",
+      "chapterId": "ch01",
+      "front": "19 世纪牛奶怎么变白？",
+      "back": "脱脂掺水后加熟石灰/白垩，再调色仿奶油。"
+    },
+    {
+      "id": "f02",
+      "chapterId": "ch02",
+      "front": "牛肉法庭靠什么？",
+      "back": "公开展示 + 化学检测 + 质询，不是只靠道德指责。"
+    },
+    {
+      "id": "f03",
+      "chapterId": "ch03",
+      "front": "试毒小组的贡献与问题？",
+      "back": "拿到人体数据；但缺伦理审查与知情同意。"
+    },
+    {
+      "id": "f04",
+      "chapterId": "ch04",
+      "front": "谁推动了 1906 年立法？",
+      "back": "小说、报纸、化学数据和公共卫生运动共同作用。"
+    },
+    {
+      "id": "f05",
+      "chapterId": "ch05",
+      "front": "ADI 怎么算？",
+      "back": "未观察到有害作用剂量 / 安全系数（通常 100）。"
+    },
+    {
+      "id": "f06",
+      "chapterId": "ch05",
+      "front": "检出就等于不安全吗？",
+      "back": "不等于；要看限值、剂量与暴露。"
+    }
+  ],
+  "claims": []
+}

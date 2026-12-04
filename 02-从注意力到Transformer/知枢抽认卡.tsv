@@ -1,0 +1,13 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:知枢::从注意力到Transformer：一部架构演化史
+#columns:Front	Back	Tags
+RNN 的两个结构性后果？	时间维不能并行；梯度沿时间连乘，容易消失或爆炸。	zhishu::transformer-history::ch01
+注意力最早是给谁打的补丁？	seq2seq：解码时回头加权看编码器状态，缓解固定向量瓶颈。	zhishu::transformer-history::ch01
+为什么要除以 √dk？	点积方差随维度增长，不除会让 softmax 饱和、梯度消失。	zhishu::transformer-history::ch02
+GPT 和 BERT 的差别用一句话说？	掩码不同：因果只能看前文能生成，双向看得见后文擅长理解。	zhishu::transformer-history::ch02
+decoder-only 为什么最后胜出？	接口天然支持“给前缀就续写”，训练目标和推理目标一致。	zhishu::transformer-history::ch03
+RoPE 解决了什么，没解决什么？	解决了相对性（内积只依赖距离）；没解决外推。	zhishu::transformer-history::ch05
+KV cache 的三次压缩是哪三步？	MQA → GQA → MLA，本质都是减少要缓存的 KV 头数或维度。	zhishu::transformer-history::ch05
+九年不倒的真正原因？	不是选了注意力，而是把块设计成可替换的容器。	zhishu::transformer-history::ch08

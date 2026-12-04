@@ -1,0 +1,847 @@
+{
+  "slug": "svm-zhishu",
+  "title": "支持向量机：从间隔到核",
+  "subtitle": "63 页课件拆成 8 章，公式可点、概念成图、错题能倒推",
+  "book": "《支持向量机》课程课件（2026-10-17，63 页）",
+  "audience": "第一次接触 SVM 的本科生",
+  "goal": "能从“最大化间隔”推到对偶问题，并用核函数解释非线性边界",
+  "learningPath": [
+    {
+      "step": "01",
+      "title": "从“分对”到“分得最稳”",
+      "chapterIds": [
+        "ch01"
+      ],
+      "checkpoint": "能说出超平面、样本间隔、分类间隔、支持向量四个概念的关系"
+    },
+    {
+      "step": "02",
+      "title": "写出硬间隔模型",
+      "chapterIds": [
+        "ch02"
+      ],
+      "checkpoint": "能从“最大化间隔”推到“最小化 ½‖w‖²”的等价形式"
+    },
+    {
+      "step": "03",
+      "title": "走通对偶七步",
+      "chapterIds": [
+        "ch03"
+      ],
+      "checkpoint": "能独立复述七步，并解释为什么数据只通过内积出现"
+    },
+    {
+      "step": "04",
+      "title": "手算一遍两点例子",
+      "chapterIds": [
+        "ch04"
+      ],
+      "checkpoint": "能用 KKT 恢复 b*，并核对原始值 p* 与对偶值 d* 相等"
+    },
+    {
+      "step": "05",
+      "title": "理解软间隔与 C",
+      "chapterIds": [
+        "ch05"
+      ],
+      "checkpoint": "能画出四种样本位置，并解释 C 变大变小的影响"
+    },
+    {
+      "step": "06",
+      "title": "进入核空间",
+      "chapterIds": [
+        "ch06"
+      ],
+      "checkpoint": "能验证多项式核的展开式，说明 γ 的作用"
+    },
+    {
+      "step": "07",
+      "title": "做一次规范实验",
+      "chapterIds": [
+        "ch07"
+      ],
+      "checkpoint": "能按“先切测试集—再交叉验证”的顺序跑通并报数"
+    },
+    {
+      "step": "08",
+      "title": "收束到结构风险",
+      "chapterIds": [
+        "ch08"
+      ],
+      "checkpoint": "能用一句话把间隔、范数与 SRM 连起来"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "第 1 章：从分类边界到间隔",
+      "file": "chapters/ch01-ch01.md",
+      "difficulty": 1,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "2–9"
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "ch02",
+      "title": "第 2 章：硬间隔的几何目标",
+      "file": "chapters/ch02-ch02.md",
+      "difficulty": 2,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "11–15"
+      },
+      "prerequisites": [
+        "ch01"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "第 3 章：对偶推导七步",
+      "file": "chapters/ch03-ch03.md",
+      "difficulty": 2,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "16–23"
+      },
+      "prerequisites": [
+        "ch02"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "第 4 章：手算示例与 KKT",
+      "file": "chapters/ch04-ch04.md",
+      "difficulty": 2,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "24–28"
+      },
+      "prerequisites": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "第 5 章：软间隔与惩罚参数 C",
+      "file": "chapters/ch05-ch05.md",
+      "difficulty": 2,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "29–36"
+      },
+      "prerequisites": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "第 6 章：特征映射与核函数",
+      "file": "chapters/ch06-ch06.md",
+      "difficulty": 3,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "37–45"
+      },
+      "prerequisites": [
+        "ch05"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "第 7 章：代码实验与规范评价",
+      "file": "chapters/ch07-ch07.md",
+      "difficulty": 3,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "46–54"
+      },
+      "prerequisites": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "第 8 章：小结与理论背景",
+      "file": "chapters/ch08-ch08.md",
+      "difficulty": 3,
+      "source": {
+        "file": "《支持向量机》课件（2026-10-17）",
+        "page": "55–63"
+      },
+      "prerequisites": [
+        "ch07"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c01",
+      "title": "超平面",
+      "file": "concepts/c01-c01.md",
+      "chapterIds": [
+        "ch01",
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c02",
+      "title": "样本间隔",
+      "file": "concepts/c02-c02.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c01"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c03",
+      "title": "支持向量",
+      "file": "concepts/c03-c03.md",
+      "chapterIds": [
+        "ch02",
+        "ch04"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c04",
+      "title": "分类间隔 Margin",
+      "file": "concepts/c04-c04.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c05",
+      "title": "函数间隔与规范化",
+      "file": "concepts/c05-c05.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c04"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c06",
+      "title": "拉格朗日乘子",
+      "file": "concepts/c06-c06.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c07",
+      "title": "KKT 条件",
+      "file": "concepts/c07-c07.md",
+      "chapterIds": [
+        "ch04",
+        "ch05"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c06",
+        "c03"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c08",
+      "title": "松弛变量",
+      "file": "concepts/c08-c08.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c07"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c09",
+      "title": "惩罚参数 C",
+      "file": "concepts/c09-c09.md",
+      "chapterIds": [
+        "ch05",
+        "ch07"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c08"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c10",
+      "title": "核函数",
+      "file": "concepts/c10-c10.md",
+      "chapterIds": [
+        "ch06"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c11",
+      "title": "高斯核与 γ",
+      "file": "concepts/c11-c11.md",
+      "chapterIds": [
+        "ch06",
+        "ch07"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c10"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    },
+    {
+      "id": "c12",
+      "title": "交叉验证",
+      "file": "concepts/c12-c12.md",
+      "chapterIds": [
+        "ch07"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c09",
+        "c11"
+      ],
+      "source": {
+        "file": "《支持向量机》课件"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "超平面",
+      "def": "把特征空间分成两半的 $d-1$ 维仿射子集，$H=\\{\\mathbf{x}:\\mathbf{w}^{T}\\mathbf{x}+b=0\\}$。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "几何间隔",
+      "def": "样本点到超平面的欧氏距离，$\\dfrac{|\\mathbf{w}^{T}\\mathbf{x}+b|}{\\|\\mathbf{w}\\|_2}$。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "函数间隔",
+      "def": "$y_i(\\mathbf{w}^{T}\\mathbf{x}_i+b)$，带符号、可缩放。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "支持向量",
+      "def": "$\\alpha_i^{\\star}>0$ 的样本，决定最终边界。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "支撑线",
+      "def": "$H_+$ 与 $H_-$：$\\mathbf{w}^{T}\\mathbf{x}+b=\\pm1$。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "硬间隔",
+      "def": "要求所有样本都满足 $y_if\\ge1$，不允许违反。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "软间隔",
+      "def": "允许部分样本违反间隔，用松弛变量计价。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "松弛变量",
+      "def": "$\\xi_i=\\max\\{0,1-y_if(\\mathbf{x}_i)\\}$。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "惩罚参数 C",
+      "def": "控制违反间隔代价的超参数，对偶中为 $\\alpha$ 的上界。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "自由支持向量",
+      "def": "$0<\\alpha_i^{\\star}<C$ 的样本，用来恢复 $b^{\\star}$。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "对偶问题",
+      "def": "把原问题转成只含 $\\alpha$ 的优化问题，$p^{\\star}=d^{\\star}$。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "互补松弛",
+      "def": "KKT 条件之一：$\\alpha_i[y_if(\\mathbf{x}_i)-1]=0$。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "核函数",
+      "def": "$K(\\mathbf{x},\\mathbf{z})=\\langle\\phi(\\mathbf{x}),\\phi(\\mathbf{z})\\rangle$。",
+      "chapterId": "ch06"
+    },
+    {
+      "term": "高斯核",
+      "def": "$K=e^{-\\gamma\\|\\mathbf{x}-\\mathbf{z}\\|^2}$，对应无穷维特征空间。",
+      "chapterId": "ch06"
+    },
+    {
+      "term": "合页损失",
+      "def": "$\\max\\{0,1-y_if(\\mathbf{x}_i)\\}$，软间隔消去松弛变量后的等价形式。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "结构风险",
+      "def": "经验风险加正则项，$R(f)=\\frac1n\\sum L+\\lambda\\Omega(f)$。",
+      "chapterId": "ch08"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q01",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "同样能把训练集分对的两个超平面，差别主要体现在（ ）。",
+      "options": [
+        "法向量的长度",
+        "离最近样本的几何距离",
+        "样本的个数",
+        "特征维数"
+      ],
+      "answer": 1,
+      "explain": "两个超平面都能分对，区别在于“安全带”有多宽——即离最近样本的几何距离 $\\rho$。",
+      "relatedConceptId": "c04",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q02",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "本课约定 $\\operatorname{sign}(0)$ 等于多少？",
+      "options": [
+        "0",
+        "+1",
+        "-1",
+        "未定义"
+      ],
+      "answer": 1,
+      "explain": "本课约定 $\\operatorname{sign}(0)=+1$，落在分界线上的样本强行算作正类。",
+      "relatedConceptId": "c01",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q03",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "规范化之后，两条支撑线之间的距离等于（ ）。",
+      "options": [
+        "$1/\\|\\mathbf{w}\\|$",
+        "$2/\\|\\mathbf{w}\\|$",
+        "$\\|\\mathbf{w}\\|$",
+        "$\\|\\mathbf{w}\\|^2$"
+      ],
+      "answer": 1,
+      "explain": "最近点函数间隔固定为 1，两条支撑线 $\\mathbf{w}^{T}\\mathbf{x}+b=\\pm1$ 的间距是 $2/\\|\\mathbf{w}\\|_2$。",
+      "relatedConceptId": "c05",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q04",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "硬间隔 SVM 的原始优化问题等价于（ ）。",
+      "options": [
+        "最大化 $\\|\\mathbf{w}\\|$",
+        "最小化 $\\tfrac12\\|\\mathbf{w}\\|^2$ 且满足 $y_if(\\mathbf{x}_i)\\ge1$",
+        "最小化松弛变量之和",
+        "最大化样本数"
+      ],
+      "answer": 1,
+      "explain": "最大化间隔 $2/\\|\\mathbf{w}\\|$ 等价于最小化 $\\|\\mathbf{w}\\|$，写成二次型即 $\\tfrac12\\|\\mathbf{w}\\|^2$。",
+      "relatedConceptId": "c04",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q05",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "对 $b$ 求极小后得到约束 $\\sum_i\\alpha_i y_i=0$，原因是（ ）。",
+      "options": [
+        "为了让 $\\alpha$ 非负",
+        "否则下确界为 $-\\infty$，对偶函数无有限值",
+        "为了保证支持向量非空",
+        "为了消去核函数"
+      ],
+      "answer": 1,
+      "explain": "$L$ 中含 $b$ 的项是 $-b\\sum_i\\alpha_i y_i$；系数不为 0 时下确界为 $-\\infty$，所以必须为 0。",
+      "relatedConceptId": "c06",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q06",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "对偶目标中，数据以什么形式参与计算？",
+      "options": [
+        "原始特征本身",
+        "样本两两内积 $\\mathbf{x}_i^{T}\\mathbf{x}_j$",
+        "样本的标签之和",
+        "样本的范数"
+      ],
+      "answer": 1,
+      "explain": "展开平方后只出现 $\\mathbf{x}_i^{T}\\mathbf{x}_j$，这正是后续引入核函数的入口。",
+      "relatedConceptId": "c10",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q07",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "强对偶 $p^{\\star}=d^{\\star}$ 成立所依赖的条件不包括（ ）。",
+      "options": [
+        "目标函数凸",
+        "约束为仿射",
+        "满足 Slater 条件",
+        "样本数大于特征维数"
+      ],
+      "answer": 3,
+      "explain": "凸性 + 仿射约束 + Slater 条件即可；样本数与特征维数的比值不影响强对偶。",
+      "relatedConceptId": "c06",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q08",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "示例中两点为 $(0,0)$ 与 $(2,2)$，求得 $\\alpha^{\\star}$ 等于（ ）。",
+      "options": [
+        "$1/2$",
+        "$1/4$",
+        "$1$",
+        "$1/8$"
+      ],
+      "answer": 1,
+      "explain": "$W(a)=2a-4a^2$，$W'(a)=2-8a=0$ 得 $a^{\\star}=1/4$，且 $W''=-8<0$ 为极大。",
+      "relatedConceptId": "c03",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q09",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "恢复 $b^{\\star}$ 时使用的样本满足（ ）。",
+      "options": [
+        "$\\alpha_i^{\\star}=0$",
+        "$\\alpha_i^{\\star}>0$",
+        "所有样本",
+        "只有负类样本"
+      ],
+      "answer": 1,
+      "explain": "互补松弛下，$\\alpha_i^{\\star}>0$ 的支持向量卡在支撑线上，用它代入 $b^{\\star}=y_j-\\mathbf{w}^{\\star T}\\mathbf{x}_j$ 即可。",
+      "relatedConceptId": "c07",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q10",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "软间隔对偶问题相比硬间隔，多出的约束是（ ）。",
+      "options": [
+        "$\\alpha_i\\ge0$",
+        "$0\\le\\alpha_i\\le C$",
+        "$\\sum_i\\alpha_i y_i=0$",
+        "$\\alpha_i\\le1$"
+      ],
+      "answer": 1,
+      "explain": "松弛变量引入后，对偶系数被上界 $C$ 截住，其余约束不变。",
+      "relatedConceptId": "c09",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q11",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "某样本 $\\xi_i=2$，说明它（ ）。",
+      "options": [
+        "满足间隔要求",
+        "分对但进入间隔",
+        "正好在分类边界上",
+        "被误分类"
+      ],
+      "answer": 3,
+      "explain": "$\\xi=0$ 满足间隔，$0<\\xi<1$ 进入间隔，$\\xi=1$ 在边界上，$\\xi>1$ 已被误分。",
+      "relatedConceptId": "c08",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q12",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "用公式恢复 $b^{\\star}$ 时，要求集合 $S_f=\\{i:0<\\alpha_i^{\\star}<C\\}$（ ）。",
+      "options": [
+        "为空",
+        "非空",
+        "等于全部样本",
+        "只含负类样本"
+      ],
+      "answer": 1,
+      "explain": "$S_f$ 是自由支持向量集合；为空时该恢复公式失效，需要另找办法。",
+      "relatedConceptId": "c07",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q13",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "核矩阵 $\\mathbf{K}$ 必须满足（ ）。",
+      "options": [
+        "对称且半正定",
+        "对角为 0",
+        "可逆",
+        "行列式为 1"
+      ],
+      "answer": 0,
+      "explain": "核对应某个特征空间的内积，因此必须对称且对任意 $\\mathbf{a}$ 有 $\\mathbf{a}^{T}\\mathbf{K}\\mathbf{a}\\ge0$。",
+      "relatedConceptId": "c10",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q14",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "二次多项式核 $K=(\\mathbf{x}^{T}\\mathbf{z})^2$ 对应的特征映射是（ ）。",
+      "options": [
+        "$(x_1,x_2)$",
+        "$(x_1^2,\\sqrt2 x_1x_2,x_2^2)$",
+        "$(x_1^2,x_2^2)$",
+        "$(x_1+x_2)^2$"
+      ],
+      "answer": 1,
+      "explain": "展开 $(x_1z_1+x_2z_2)^2$ 得 $x_1^2z_1^2+2x_1x_2z_1z_2+x_2^2z_2^2$，中间项系数 2 拆成 $\\sqrt2\\cdot\\sqrt2$。",
+      "relatedConceptId": "c10",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q15",
+      "chapterId": "ch07",
+      "type": "single",
+      "question": "标准化时 $\\mu$ 与 $s$ 应当（ ）。",
+      "options": [
+        "用全量数据计算",
+        "只用训练折计算",
+        "用测试集计算",
+        "固定为 0 和 1"
+      ],
+      "answer": 1,
+      "explain": "验证集与测试集必须沿用训练时得到的同一组统计量，否则信息泄漏，评估结果失真。",
+      "relatedConceptId": "c12",
+      "optionMisconceptions": []
+    },
+    {
+      "id": "q16",
+      "chapterId": "ch07",
+      "type": "single",
+      "question": "规范的评价顺序是（ ）。",
+      "options": [
+        "先交叉验证选参，再切测试集",
+        "先切测试集，再在训练集内做交叉验证与选参",
+        "在测试集上选参",
+        "不做划分，直接看训练准确率"
+      ],
+      "answer": 1,
+      "explain": "测试集必须先切出并保持不动，选参全过程只在训练集内部进行。",
+      "relatedConceptId": "c12",
+      "optionMisconceptions": []
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f01",
+      "chapterId": "ch01",
+      "front": "同样是分类线，差别在哪？",
+      "back": "离最近样本的几何距离，也就是隔离带有多宽。"
+    },
+    {
+      "id": "f02",
+      "chapterId": "ch01",
+      "front": "sign(0) 在本课里等于几？",
+      "back": "+1，落在边界上的样本算作正类。"
+    },
+    {
+      "id": "f03",
+      "chapterId": "ch02",
+      "front": "规范化固定的是什么？",
+      "back": "决策函数的尺度，不是数据的均值和方差。"
+    },
+    {
+      "id": "f04",
+      "chapterId": "ch02",
+      "front": "间隔宽度等于多少？",
+      "back": "规范化后等于 2/‖w‖，所以最大化间隔就是最小化 ‖w‖。"
+    },
+    {
+      "id": "f05",
+      "chapterId": "ch03",
+      "front": "对 b 求极小的结果？",
+      "back": "Σα_i y_i = 0；否则下确界为 −∞。"
+    },
+    {
+      "id": "f06",
+      "chapterId": "ch03",
+      "front": "对偶目标里数据以什么出现？",
+      "back": "只以样本两两内积出现，这是核函数的入口。"
+    },
+    {
+      "id": "f07",
+      "chapterId": "ch04",
+      "front": "两点例子算出多少？",
+      "back": "α* = 1/4，w* = (1/2,1/2)，b* = −1。"
+    },
+    {
+      "id": "f08",
+      "chapterId": "ch04",
+      "front": "原始值和对偶值相等说明了什么？",
+      "back": "强对偶成立，p* = d* = 1/4。"
+    },
+    {
+      "id": "f09",
+      "chapterId": "ch05",
+      "front": "ξ = 1 代表样本在哪？",
+      "back": "正好落在分类边界上，分对分错各占一半。"
+    },
+    {
+      "id": "f10",
+      "chapterId": "ch05",
+      "front": "C 与对偶系数的关系？",
+      "back": "α 被截在 [0, C]，C 控制违反间隔的代价。"
+    },
+    {
+      "id": "f11",
+      "chapterId": "ch06",
+      "front": "核矩阵要满足什么？",
+      "back": "对称且半正定，才能对应某个特征空间的内积。"
+    },
+    {
+      "id": "f12",
+      "chapterId": "ch07",
+      "front": "评价的正确顺序？",
+      "back": "先切测试集，再在训练集内部标准化、交叉验证、选参。"
+    },
+    {
+      "id": "f13",
+      "chapterId": "ch07",
+      "front": "标准化的均值来自哪？",
+      "back": "只来自训练折，测试集沿用同一组统计量。"
+    },
+    {
+      "id": "f14",
+      "chapterId": "ch08",
+      "front": "一句话把间隔和 SRM 连起来？",
+      "back": "间隔来自 2/‖w‖，最小化范数就是结构风险最小化的一次落地。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl01",
+      "page": 8,
+      "quote": "本课约定sign(0) = +1，边界上的预测归入正类",
+      "zh": "本课约定sign(0) = +1，边界上的预测归入正类"
+    },
+    {
+      "id": "cl02",
+      "page": 11,
+      "quote": "在保证分类正确的前提下，最大化最小几何间隔",
+      "zh": "在保证分类正确的前提下，最大化最小几何间隔"
+    },
+    {
+      "id": "cl03",
+      "page": 12,
+      "quote": "规范化固定的是决策函数的尺度，不是数据的均值和方差",
+      "zh": "规范化固定的是决策函数的尺度，不是数据的均值和方差"
+    },
+    {
+      "id": "cl04",
+      "page": 15,
+      "quote": "图中的M 是两条平行支撑线之间的垂直距离",
+      "zh": "图中的M 是两条平行支撑线之间的垂直距离"
+    },
+    {
+      "id": "cl05",
+      "page": 20,
+      "quote": "只有b 的线性系数为0，对偶函数才有有限值",
+      "zh": "只有b 的线性系数为0，对偶函数才有有限值"
+    },
+    {
+      "id": "cl06",
+      "page": 22,
+      "quote": "最终目标只通过样本两两内积依赖输入数据，这为核函数提供入口",
+      "zh": "最终目标只通过样本两两内积依赖输入数据，这为核函数提供入口"
+    },
+    {
+      "id": "cl07",
+      "page": 39,
+      "quote": "映射不保证任意数据都线性可分",
+      "zh": "映射不保证任意数据都线性可分"
+    },
+    {
+      "id": "cl08",
+      "page": 51,
+      "quote": "C 控制违反间隔的代价，不能只比较训练集表现",
+      "zh": "C 控制违反间隔的代价，不能只比较训练集表现"
+    },
+    {
+      "id": "cl09",
+      "page": 52,
+      "quote": "先划分测试集，再在训练集内部做标准化、交叉验证与选参",
+      "zh": "先划分测试集，再在训练集内部做标准化、交叉验证与选参"
+    }
+  ]
+}

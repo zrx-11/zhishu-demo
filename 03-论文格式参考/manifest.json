@@ -1,0 +1,293 @@
+{
+ "slug": "paper-format",
+ "title": "论文格式参考：社区制与参考文献",
+ "subtitle": "9 页论文，拆成 3 章：看懂内容，也看懂它的参考文献怎么写",
+ "book": "《论文格式参考（特别是参考文献）》（9 页）",
+ "audience": "第一次写课程论文、被格式卡住的人",
+ "goal": "读完能按 GB/T 7714 的顺序与标点，独立写对一条期刊文献",
+ "learningPath": [
+  {
+   "step": "01",
+   "title": "第 1 章：这篇文章在讲什么",
+   "chapterIds": [
+    "ch01"
+   ],
+   "checkpoint": "能用自己的话讲清这一章的主线"
+  },
+  {
+   "step": "02",
+   "title": "第 2 章：社区制是怎么一步步改出来的",
+   "chapterIds": [
+    "ch02"
+   ],
+   "checkpoint": "能用自己的话讲清这一章的主线"
+  },
+  {
+   "step": "03",
+   "title": "第 3 章：参考文献怎么写才规范",
+   "chapterIds": [
+    "ch03"
+   ],
+   "checkpoint": "能用自己的话讲清这一章的主线"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "ch01",
+   "title": "第 1 章：这篇文章在讲什么",
+   "file": "chapters/ch01-ch01.md",
+   "difficulty": 1,
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）",
+    "page": "1–3"
+   },
+   "prerequisites": []
+  },
+  {
+   "id": "ch02",
+   "title": "第 2 章：社区制是怎么一步步改出来的",
+   "file": "chapters/ch02-ch02.md",
+   "difficulty": 1,
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）",
+    "page": "4–8"
+   },
+   "prerequisites": [
+    "ch01"
+   ]
+  },
+  {
+   "id": "ch03",
+   "title": "第 3 章：参考文献怎么写才规范",
+   "file": "chapters/ch03-ch03.md",
+   "difficulty": 1,
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）",
+    "page": "9–9"
+   },
+   "prerequisites": [
+    "ch02"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c01",
+   "title": "单位制、街居制、社区制",
+   "file": "concepts/c01-c01.md",
+   "chapterIds": [
+    "ch01",
+    "ch02"
+   ],
+   "difficulty": "基础",
+   "prerequisites": [],
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）"
+   }
+  },
+  {
+   "id": "c02",
+   "title": "自上而下与地方创新",
+   "file": "concepts/c02-c02.md",
+   "chapterIds": [
+    "ch02"
+   ],
+   "difficulty": "进阶",
+   "prerequisites": [
+    "c01"
+   ],
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）"
+   }
+  },
+  {
+   "id": "c03",
+   "title": "参考文献的六个要素",
+   "file": "concepts/c03-c03.md",
+   "chapterIds": [
+    "ch03"
+   ],
+   "difficulty": "基础",
+   "prerequisites": [],
+   "source": {
+    "file": "《论文格式参考（特别是参考文献）》（9 页）"
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": "单位制",
+   "def": "以工作单位为载体、包办福利与管理的城市基层体制。",
+   "chapterId": "ch01"
+  },
+  {
+   "term": "街居制",
+   "def": "单位瓦解后，由街道与居委会承担基层事务的体制。",
+   "chapterId": "ch01"
+  },
+  {
+   "term": "社区制",
+   "def": "以社区为单元重建的城市基层治理体制。",
+   "chapterId": "ch01"
+  },
+  {
+   "term": "文献类型标识",
+   "def": "方括号内的单字母，标明文献种类：[J] 期刊、[M] 专著、[C] 论文集、[D] 学位论文。",
+   "chapterId": "ch03"
+  },
+  {
+   "term": "著录",
+   "def": "按统一顺序与标点记录文献信息，供读者回溯。",
+   "chapterId": "ch03"
+  },
+  {
+   "term": "角标",
+   "def": "正文中标注引用序号的上标数字，与文末条目一一对应。",
+   "chapterId": "ch03"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q01",
+   "chapterId": "ch02",
+   "type": "single",
+   "question": "按这篇文章的判断，社区制出现的主要原因是（ ）。",
+   "options": [
+    "单位制自然演化出来的",
+    "为了让单位制改革得以进行",
+    "居民自发组织起来的",
+    "外来制度移植"
+   ],
+   "answer": 1,
+   "explain": "文章明确说：不是单位瓦解的结果，而是改革单位才需要社区。",
+   "relatedConceptId": "c01",
+   "optionMisconceptions": []
+  },
+  {
+   "id": "q02",
+   "chapterId": "ch02",
+   "type": "single",
+   "question": "社区制演进的机制被概括为（ ）。",
+   "options": [
+    "中央统一规划、地方执行",
+    "自上而下推动 + 问题导向的地方创新",
+    "完全自下而上",
+    "市场主导"
+   ],
+   "answer": 1,
+   "explain": "中央部委牵头扩张事务，地方先试再上升为政策。",
+   "relatedConceptId": "c02",
+   "optionMisconceptions": []
+  },
+  {
+   "id": "q03",
+   "chapterId": "ch02",
+   "type": "single",
+   "question": "地方创新的顺序是（ ）。",
+   "options": [
+    "先立法、再试点",
+    "先试验示范、再上升为国家政策",
+    "先全国推广、再修正",
+    "先学术研究、再实践"
+   ],
+   "answer": 1,
+   "explain": "问题导向、学习创新：试点—示范—上升—对地方形成要求。",
+   "relatedConceptId": "c02",
+   "optionMisconceptions": []
+  },
+  {
+   "id": "q04",
+   "chapterId": "ch03",
+   "type": "single",
+   "question": "文献类型标识 [J] 表示（ ）。",
+   "options": [
+    "专著",
+    "期刊文章",
+    "论文集",
+    "学位论文"
+   ],
+   "answer": 1,
+   "explain": "[J]=期刊，[M]=专著，[C]=论文集，[D]=学位论文。",
+   "relatedConceptId": "c03",
+   "optionMisconceptions": []
+  },
+  {
+   "id": "q05",
+   "chapterId": "ch03",
+   "type": "single",
+   "question": "期刊文献的年份、期号、页码之间正确的写法是（ ）。",
+   "options": [
+    "2003, 6, 52-62",
+    "2003，( 6) : 52 － 62",
+    "2003 年第 6 期第 52 页",
+    "2003(6)52"
+   ],
+   "answer": 1,
+   "explain": "中文著录习惯：年，( 期) : 起页 － 止页，用全角符号。",
+   "relatedConceptId": "c03",
+   "optionMisconceptions": []
+  },
+  {
+   "id": "q06",
+   "chapterId": "ch03",
+   "type": "single",
+   "question": "正文角标与文末列表的关系是（ ）。",
+   "options": [
+    "各自独立编号",
+    "角标数字对应文末同号条目",
+    "按出现顺序随意标注",
+    "只标作者"
+   ],
+   "answer": 1,
+   "explain": "编号错位是最常见的格式错误，评审一眼能看出。",
+   "relatedConceptId": "c03",
+   "optionMisconceptions": []
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f01",
+   "chapterId": "ch01",
+   "front": "三种基层体制的先后顺序？",
+   "back": "单位制 → 街居制 → 社区制。"
+  },
+  {
+   "id": "f02",
+   "chapterId": "ch02",
+   "front": "社区制为什么被造出来？",
+   "back": "为了让单位制改革能进行，需要一个接住社会事务的单元。"
+  },
+  {
+   "id": "f03",
+   "chapterId": "ch02",
+   "front": "地方创新四步？",
+   "back": "试点 → 示范 → 上升为国家政策 → 对地方形成要求。"
+  },
+  {
+   "id": "f04",
+   "chapterId": "ch03",
+   "front": "一条期刊文献的六要素？",
+   "back": "序号、作者、题名、类型标识、出处、年卷期与页码。"
+  }
+ ],
+ "claims": [
+  {
+   "id": "cl01",
+   "page": 9,
+   "quote": "［5］何海兵．我国城市基层社会管理体制的变迁: 从单位制、街居制到社区制［J］．管理世界，2003，( 6) : 52 － 62．",
+   "zh": "一条标准的期刊文献著录：作者、题名、类型、出处、年卷期、页码。"
+  },
+  {
+   "id": "cl02",
+   "page": 9,
+   "quote": "［6］ 徐永祥．和谐社会建构中的民间组织及其社会政策 ［J］．学海，2006，( 6) : 57 －61．",
+   "zh": "同一格式的另一条实例，可用来核对标点位置。"
+  },
+  {
+   "id": "cl03",
+   "page": 9,
+   "quote": "［7］郑杭生，黄家亮．当前我国社会管理和社区治理的新趋势",
+   "zh": "两位作者的写法：中文用逗号分隔，不用顿号。"
+  }
+ ]
+}

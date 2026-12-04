@@ -1,0 +1,589 @@
+{
+  "slug": "analysis-i",
+  "title": "分析 I：从数系到微分的底层搭建",
+  "subtitle": "Amann & Escher 前五章，按依赖顺序重排",
+  "book": "《分析 I》Herbert Amann / Joachim Escher（352 页）",
+  "audience": "数学类、信息与计算科学等需要实分析基础的本科生",
+  "goal": "能说清实数完备性为什么是极限、连续、微分的地基",
+  "learningPath": [
+    {
+      "step": "01",
+      "title": "读对量词",
+      "chapterIds": [
+        "ch01"
+      ],
+      "checkpoint": "能写出连续与一致连续的 ε-δ 定义并说出差别"
+    },
+    {
+      "step": "02",
+      "title": "数系与基数",
+      "chapterIds": [
+        "ch02"
+      ],
+      "checkpoint": "能说明有理数可数、实数不可数"
+    },
+    {
+      "step": "03",
+      "title": "补齐实数的洞",
+      "chapterIds": [
+        "ch03"
+      ],
+      "checkpoint": "能说出完备性的三种等价表述"
+    },
+    {
+      "step": "04",
+      "title": "极限与级数",
+      "chapterIds": [
+        "ch04"
+      ],
+      "checkpoint": "能判断绝对收敛、条件收敛与幂级数半径"
+    },
+    {
+      "step": "05",
+      "title": "连续与微分",
+      "chapterIds": [
+        "ch05"
+      ],
+      "checkpoint": "能用紧致性证明最值存在，用中值定理估计函数差"
+    },
+    {
+      "step": "06",
+      "title": "函数序列",
+      "chapterIds": [
+        "ch06"
+      ],
+      "checkpoint": "能举出逐点收敛但不一致收敛的例子"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "逻辑、集合与函数：分析的语法",
+      "file": "chapters/ch01-ch01.md",
+      "difficulty": 1,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p8–27"
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "ch02",
+      "title": "自然数、可数性与代数结构",
+      "file": "chapters/ch02-ch02.md",
+      "difficulty": 2,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p28–110"
+      },
+      "prerequisites": [
+        "ch01"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "实数：完备性从哪里来",
+      "file": "chapters/ch03-ch03.md",
+      "difficulty": 2,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p79–110"
+      },
+      "prerequisites": [
+        "ch02"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "收敛、完备与级数",
+      "file": "chapters/ch04-ch04.md",
+      "difficulty": 3,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p111–184"
+      },
+      "prerequisites": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "连续、紧致与一元微分",
+      "file": "chapters/ch05-ch05.md",
+      "difficulty": 3,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p185–254"
+      },
+      "prerequisites": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "函数序列：把“逐点”换成“一致”",
+      "file": "chapters/ch06-ch06.md",
+      "difficulty": 3,
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）",
+        "page": "p310–345"
+      },
+      "prerequisites": [
+        "ch05"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c01",
+      "title": "量词",
+      "file": "concepts/c01-c01.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c02",
+      "title": "映射",
+      "file": "concepts/c02-c02.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c01"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c03",
+      "title": "等价关系",
+      "file": "concepts/c03-c03.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c04",
+      "title": "可数集",
+      "file": "concepts/c04-c04.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c03"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c05",
+      "title": "域",
+      "file": "concepts/c05-c05.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c04"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c06",
+      "title": "完备性",
+      "file": "concepts/c06-c06.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c07",
+      "title": "柯西列",
+      "file": "concepts/c07-c07.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c06"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c08",
+      "title": "绝对收敛",
+      "file": "concepts/c08-c08.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c07"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c09",
+      "title": "紧致性",
+      "file": "concepts/c09-c09.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c08"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c10",
+      "title": "一致收敛",
+      "file": "concepts/c10-c10.md",
+      "chapterIds": [
+        "ch06"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c09"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c11",
+      "title": "导数",
+      "file": "concepts/c11-c11.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c10"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    },
+    {
+      "id": "c12",
+      "title": "中值定理",
+      "file": "concepts/c12-c12.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c11"
+      ],
+      "source": {
+        "file": "分析 I（Herbert Amann / Joachim Escher）"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "单射",
+      "def": "$f(a)=f(b)\\Rightarrow a=b$。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "满射",
+      "def": "$f(A)=B$，每个目标元素都有原像。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "等价类",
+      "def": "等价关系下与某个元素等价的全部元素。",
+      "chapterId": "ch01"
+    },
+    {
+      "term": "可数集",
+      "def": "能与自然数集建立双射的集合。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "上确界",
+      "def": "最小的上界；完备性保证非空有上界集合有上确界。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "柯西列",
+      "def": "项与项之后越来越近的数列；在完备空间中必收敛。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "绝对收敛",
+      "def": "$\\sum |a_n|$ 收敛。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "紧致集",
+      "def": "每个开覆盖都有有限子覆盖；$\\mathbb{R}^n$ 中为有界闭集。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "一致收敛",
+      "def": "函数列在整体上一致靠近极限函数。",
+      "chapterId": "ch06"
+    },
+    {
+      "term": "中值定理",
+      "def": "$f(b)-f(a)=f'(\\xi)(b-a)$。",
+      "chapterId": "ch05"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q01",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "“$\\forall\\varepsilon>0\\ \\exists\\delta>0$”中，$\\delta$ 可以依赖于（ ）。",
+      "options": [
+        "$x$",
+        "$\\varepsilon$",
+        "$f$",
+        "什么都不能依赖"
+      ],
+      "answer": 1,
+      "explain": "δ 可以随 ε 变小；若要求 δ 与 ε 无关，就是另一类定义。",
+      "relatedConceptId": "c01"
+    },
+    {
+      "id": "q02",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "双射要求（ ）。",
+      "options": [
+        "只单射",
+        "只满射",
+        "既单射又满射",
+        "既不多不少"
+      ],
+      "answer": 2,
+      "explain": "双射 = 单射 + 满射。",
+      "relatedConceptId": "c02"
+    },
+    {
+      "id": "q03",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "下列哪个集合不可数？",
+      "options": [
+        "$\\mathbb{Z}$",
+        "$\\mathbb{Q}$",
+        "$\\mathbb{R}$",
+        "$\\mathbb{N}\\times\\mathbb{N}$"
+      ],
+      "answer": 2,
+      "explain": "实数不可数；前三个都可数。",
+      "relatedConceptId": "c04"
+    },
+    {
+      "id": "q04",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "域与环的关键区别是（ ）。",
+      "options": [
+        "加法交换",
+        "每个非零元有乘法逆元",
+        "有单位元",
+        "有分配律"
+      ],
+      "answer": 1,
+      "explain": "域要求非零元都能除。",
+      "relatedConceptId": "c05"
+    },
+    {
+      "id": "q05",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "实数完备性最直接的表述是（ ）。",
+      "options": [
+        "任何数列都收敛",
+        "柯西列都收敛",
+        "所有集合都有上界",
+        "有理数稠密"
+      ],
+      "answer": 1,
+      "explain": "完备性 = 柯西列收敛；不是所有数列都收敛。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q06",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "$\\sqrt2$ 的有理逼近在 $\\mathbb{Q}$ 中（ ）。",
+      "options": [
+        "收敛到 $\\sqrt2$",
+        "是柯西列但不收敛",
+        "不是柯西列",
+        "收敛到 0"
+      ],
+      "answer": 1,
+      "explain": "它逼近一个不在 $\\mathbb{Q}$ 里的数，所以在 $\\mathbb{Q}$ 中不收敛。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q07",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "级数收敛的必要条件是（ ）。",
+      "options": [
+        "通项趋于 0",
+        "通项单调",
+        "绝对收敛",
+        "部分和有界"
+      ],
+      "answer": 0,
+      "explain": "通项不趋于 0 必发散；但通项趋于 0 不一定收敛。",
+      "relatedConceptId": "c08"
+    },
+    {
+      "id": "q08",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "绝对收敛与收敛的关系是（ ）。",
+      "options": [
+        "等价",
+        "绝对收敛 $\\Rightarrow$ 收敛",
+        "收敛 $\\Rightarrow$ 绝对收敛",
+        "没有关系"
+      ],
+      "answer": 1,
+      "explain": "绝对收敛更强；条件收敛是反例。",
+      "relatedConceptId": "c08"
+    },
+    {
+      "id": "q09",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "紧集上的连续实函数（ ）。",
+      "options": [
+        "一定取到最大值和最小值",
+        "一定单调",
+        "一定可微",
+        "一定无界"
+      ],
+      "answer": 0,
+      "explain": "连续 + 紧致保证最值存在。",
+      "relatedConceptId": "c09"
+    },
+    {
+      "id": "q10",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "可微与连续的关系是（ ）。",
+      "options": [
+        "可微 $\\Rightarrow$ 连续",
+        "连续 $\\Rightarrow$ 可微",
+        "等价",
+        "无关"
+      ],
+      "answer": 0,
+      "explain": "$|x|$ 在 0 连续但不可微。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q11",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "一致收敛比逐点收敛多要求（ ）。",
+      "options": [
+        "每个点都收敛",
+        "整体上同时靠近",
+        "函数有界",
+        "定义域紧"
+      ],
+      "answer": 1,
+      "explain": "一致收敛控制的是 sup 范数。",
+      "relatedConceptId": "c10"
+    },
+    {
+      "id": "q12",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "$f_n(x)=x^n$ 在 $[0,1]$ 上逐点收敛，极限函数在 $x=1$ 处（ ）。",
+      "options": [
+        "等于 0",
+        "等于 1",
+        "不存在",
+        "振荡"
+      ],
+      "answer": 1,
+      "explain": "x<1 时趋于 0，x=1 时恒为 1，所以极限不连续。",
+      "relatedConceptId": "c10"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f01",
+      "chapterId": "ch01",
+      "front": "∀ε∃δ 与 ∃δ∀ε 的差别？",
+      "back": "前者 δ 可依赖 ε；后者一个 δ 通吃所有 ε。"
+    },
+    {
+      "id": "f02",
+      "chapterId": "ch02",
+      "front": "Q 可数，R 为什么不可数？",
+      "back": "Cantor 对角线：R 不能与 N 建立双射。"
+    },
+    {
+      "id": "f03",
+      "chapterId": "ch03",
+      "front": "完备性的三种说法？",
+      "back": "确界原理、单调有界、柯西列收敛。"
+    },
+    {
+      "id": "f04",
+      "chapterId": "ch04",
+      "front": "绝对收敛与条件收敛？",
+      "back": "绝对收敛更强；条件收敛可重排改变和。"
+    },
+    {
+      "id": "f05",
+      "chapterId": "ch05",
+      "front": "紧集上连续函数的最值？",
+      "back": "一定取到最大值和最小值。"
+    },
+    {
+      "id": "f06",
+      "chapterId": "ch06",
+      "front": "一致收敛保住了什么？",
+      "back": "连续性；加上导数一致收敛才保可微。"
+    }
+  ],
+  "claims": []
+}

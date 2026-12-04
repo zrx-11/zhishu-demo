@@ -1,0 +1,19 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:知枢::支持向量机：从间隔到核
+#columns:Front	Back	Tags
+同样是分类线，差别在哪？	离最近样本的几何距离，也就是隔离带有多宽。	zhishu::svm-zhishu::ch01
+sign(0) 在本课里等于几？	+1，落在边界上的样本算作正类。	zhishu::svm-zhishu::ch01
+规范化固定的是什么？	决策函数的尺度，不是数据的均值和方差。	zhishu::svm-zhishu::ch02
+间隔宽度等于多少？	规范化后等于 2/‖w‖，所以最大化间隔就是最小化 ‖w‖。	zhishu::svm-zhishu::ch02
+对 b 求极小的结果？	Σα_i y_i = 0；否则下确界为 −∞。	zhishu::svm-zhishu::ch03
+对偶目标里数据以什么出现？	只以样本两两内积出现，这是核函数的入口。	zhishu::svm-zhishu::ch03
+两点例子算出多少？	α<i> = 1/4，w</i> = (1/2,1/2)，b* = −1。	zhishu::svm-zhishu::ch04
+原始值和对偶值相等说明了什么？	强对偶成立，p<i> = d</i> = 1/4。	zhishu::svm-zhishu::ch04
+ξ = 1 代表样本在哪？	正好落在分类边界上，分对分错各占一半。	zhishu::svm-zhishu::ch05
+C 与对偶系数的关系？	α 被截在 [0, C]，C 控制违反间隔的代价。	zhishu::svm-zhishu::ch05
+核矩阵要满足什么？	对称且半正定，才能对应某个特征空间的内积。	zhishu::svm-zhishu::ch06
+评价的正确顺序？	先切测试集，再在训练集内部标准化、交叉验证、选参。	zhishu::svm-zhishu::ch07
+标准化的均值来自哪？	只来自训练折，测试集沿用同一组统计量。	zhishu::svm-zhishu::ch07
+一句话把间隔和 SRM 连起来？	间隔来自 2/‖w‖，最小化范数就是结构风险最小化的一次落地。	zhishu::svm-zhishu::ch08

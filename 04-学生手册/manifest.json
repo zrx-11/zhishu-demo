@@ -1,0 +1,611 @@
+{
+  "slug": "student-handbook",
+  "title": "学生手册：把 236 页拆成办事路径",
+  "subtitle": "从入学注册到申诉，六条线走完一本校规",
+  "book": "《2025 年学生手册》柳州职业技术大学（236 页）",
+  "audience": "2026 级新生与需要办理学籍、奖惩、申诉的学生",
+  "goal": "遇到学籍、考勤、预警、处分问题时，知道查哪一章、找哪个部门、留什么证据",
+  "learningPath": [
+    {
+      "step": "01",
+      "title": "先认地图",
+      "chapterIds": [
+        "ch01"
+      ],
+      "checkpoint": "能说出七个板块各自解决什么问题"
+    },
+    {
+      "step": "02",
+      "title": "学籍起点",
+      "chapterIds": [
+        "ch02"
+      ],
+      "checkpoint": "能列出入学、注册、休学、复学的时间点"
+    },
+    {
+      "step": "03",
+      "title": "考勤与成绩",
+      "chapterIds": [
+        "ch03"
+      ],
+      "checkpoint": "能区分缺勤、挂科、学分不足三种风险"
+    },
+    {
+      "step": "04",
+      "title": "学籍异动",
+      "chapterIds": [
+        "ch04"
+      ],
+      "checkpoint": "能说清重修、转专业、休学、退学各要什么材料"
+    },
+    {
+      "step": "05",
+      "title": "预警与活动分",
+      "chapterIds": [
+        "ch05"
+      ],
+      "checkpoint": "能对八类预警说出触发条件与补救动作"
+    },
+    {
+      "step": "06",
+      "title": "处分与申诉",
+      "chapterIds": [
+        "ch06"
+      ],
+      "checkpoint": "能复述 10 日、15 日、15 日三个时限"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "先看地图：一本手册，七条线",
+      "file": "chapters/ch01-ch01.md",
+      "difficulty": 1,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "目录"
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "ch02",
+      "title": "入学、注册与修业年限",
+      "file": "chapters/ch02-ch02.md",
+      "difficulty": 2,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "p1–8"
+      },
+      "prerequisites": [
+        "ch01"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "考勤、考核与成绩",
+      "file": "chapters/ch03-ch03.md",
+      "difficulty": 2,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "p9–15"
+      },
+      "prerequisites": [
+        "ch02"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "重修、转专业、休学与退学",
+      "file": "chapters/ch04-ch04.md",
+      "difficulty": 3,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "p16–24"
+      },
+      "prerequisites": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "学业预警与第二课堂",
+      "file": "chapters/ch05-ch05.md",
+      "difficulty": 2,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "p25"
+      },
+      "prerequisites": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "处分、申诉与证据链",
+      "file": "chapters/ch06-ch06.md",
+      "difficulty": 3,
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）",
+        "page": "p28–33"
+      },
+      "prerequisites": [
+        "ch05"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c01",
+      "title": "手册结构",
+      "file": "concepts/c01-c01.md",
+      "chapterIds": [
+        "ch01"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c02",
+      "title": "学籍",
+      "file": "concepts/c02-c02.md",
+      "chapterIds": [
+        "ch01",
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c01"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c03",
+      "title": "注册",
+      "file": "concepts/c03-c03.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c02"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c04",
+      "title": "修业年限",
+      "file": "concepts/c04-c04.md",
+      "chapterIds": [
+        "ch02"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c03"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c05",
+      "title": "考勤",
+      "file": "concepts/c05-c05.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c04"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c06",
+      "title": "成绩与学分",
+      "file": "concepts/c06-c06.md",
+      "chapterIds": [
+        "ch03"
+      ],
+      "difficulty": "基础",
+      "prerequisites": [
+        "c05"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c07",
+      "title": "重修与免修",
+      "file": "concepts/c07-c07.md",
+      "chapterIds": [
+        "ch04"
+      ],
+      "difficulty": "进阶",
+      "prerequisites": [
+        "c06"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c08",
+      "title": "学业预警",
+      "file": "concepts/c08-c08.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c07"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c09",
+      "title": "第二课堂",
+      "file": "concepts/c09-c09.md",
+      "chapterIds": [
+        "ch05"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c08"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c10",
+      "title": "处分",
+      "file": "concepts/c10-c10.md",
+      "chapterIds": [
+        "ch06"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c09"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    },
+    {
+      "id": "c11",
+      "title": "申诉",
+      "file": "concepts/c11-c11.md",
+      "chapterIds": [
+        "ch06"
+      ],
+      "difficulty": "重点",
+      "prerequisites": [
+        "c10"
+      ],
+      "source": {
+        "file": "2025年《学生手册》ZG.pdf（柳州职业技术大学，2025-09）"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "学籍",
+      "def": "学生在校的法律身份，入学注册取得，毕业、结业、退学或开除后终止。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "注册",
+      "def": "每学期开学确认在校状态的手续。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "修业年限",
+      "def": "允许完成学业的时间区间，不等同于基本学制。",
+      "chapterId": "ch02"
+    },
+    {
+      "term": "缓考",
+      "def": "因病因事不能按时参加考试，经批准后延期考试。",
+      "chapterId": "ch03"
+    },
+    {
+      "term": "重修",
+      "def": "课程不合格后重新学习并参加考核。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "免修",
+      "def": "符合条件时申请不修某门课，直接取得学分。",
+      "chapterId": "ch04"
+    },
+    {
+      "term": "学业预警",
+      "def": "对可能无法按期毕业的学生发出的提醒与干预。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "第二课堂",
+      "def": "课外活动、实践、志愿等按分类认定活动分与诚信分的培养环节。",
+      "chapterId": "ch05"
+    },
+    {
+      "term": "留校察看",
+      "def": "一种纪律处分，察看期内再犯可能加重处分。",
+      "chapterId": "ch06"
+    },
+    {
+      "term": "申诉",
+      "def": "对处理或处分不服，向学校申诉处理委员会提出书面复查请求。",
+      "chapterId": "ch06"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q01",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "查一条校规，第一步最该做什么？",
+      "options": [
+        "背下全部条款",
+        "先定位它属于哪个板块",
+        "直接找校长",
+        "问同学"
+      ],
+      "answer": 1,
+      "explain": "先定位板块，再找条款和办理部门，比从头读到尾快。",
+      "relatedConceptId": "c01"
+    },
+    {
+      "id": "q02",
+      "chapterId": "ch01",
+      "type": "single",
+      "question": "“活动分不达标”属于哪条线？",
+      "options": [
+        "学籍管理",
+        "第二课堂与预警",
+        "申诉",
+        "附则"
+      ],
+      "answer": 1,
+      "explain": "活动分、诚信分属于第二课堂，同时会触发学业预警。",
+      "relatedConceptId": "c09"
+    },
+    {
+      "id": "q03",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "“学制”和“修业年限”的关系是（ ）。",
+      "options": [
+        "完全相同",
+        "学制是基本年限，修业年限是允许完成学业的时间区间",
+        "修业年限更短",
+        "只有本科才有"
+      ],
+      "answer": 1,
+      "explain": "两者常被混用，但手册把它们分开写。",
+      "relatedConceptId": "c04"
+    },
+    {
+      "id": "q04",
+      "chapterId": "ch02",
+      "type": "single",
+      "question": "每学期开学没有注册，最直接的后果是（ ）。",
+      "options": [
+        "自动毕业",
+        "可能影响选课、考试与毕业",
+        "只影响宿舍",
+        "没有影响"
+      ],
+      "answer": 1,
+      "explain": "注册是在校状态的确认，不是形式。",
+      "relatedConceptId": "c03"
+    },
+    {
+      "id": "q05",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "缺勤达到规定学时，可能（ ）。",
+      "options": [
+        "取消考试资格或按旷课处理",
+        "自动获得学分",
+        "只扣平时分",
+        "转为免修"
+      ],
+      "answer": 0,
+      "explain": "考勤不是只扣分，严重时会影响考试资格。",
+      "relatedConceptId": "c05"
+    },
+    {
+      "id": "q06",
+      "chapterId": "ch03",
+      "type": "single",
+      "question": "成绩、学分、绩点三者的关系，正确的是（ ）。",
+      "options": [
+        "完全一样",
+        "成绩是课程结果，学分是计量单位，绩点是加权指标",
+        "学分就是绩点",
+        "绩点只看选修课"
+      ],
+      "answer": 1,
+      "explain": "评优、升本、毕业看的是不同组合，不能混为一谈。",
+      "relatedConceptId": "c06"
+    },
+    {
+      "id": "q07",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "申请免修通常需要（ ）。",
+      "options": [
+        "口头说明",
+        "成绩证明与审批",
+        "重新交学费",
+        "放弃学籍"
+      ],
+      "answer": 1,
+      "explain": "免修要证明你已经达到课程要求，并走审批。",
+      "relatedConceptId": "c07"
+    },
+    {
+      "id": "q08",
+      "chapterId": "ch04",
+      "type": "single",
+      "question": "休学期满后，正确动作是（ ）。",
+      "options": [
+        "自动回校上课",
+        "按时申请复学",
+        "重新参加高考",
+        "不用管"
+      ],
+      "answer": 1,
+      "explain": "休学不是“暂停键”，期满要办复学；逾期可能按退学处理。",
+      "relatedConceptId": "c07"
+    },
+    {
+      "id": "q09",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "学业预警的性质是（ ）。",
+      "options": [
+        "处分",
+        "提醒与干预",
+        "奖学金",
+        "考试"
+      ],
+      "answer": 1,
+      "explain": "预警是纠偏机制，不是纪律处分。",
+      "relatedConceptId": "c08"
+    },
+    {
+      "id": "q10",
+      "chapterId": "ch05",
+      "type": "single",
+      "question": "第二课堂材料最晚什么时候准备？",
+      "options": [
+        "毕业前一周",
+        "活动发生时随手留证",
+        "毕业后",
+        "不需要"
+      ],
+      "answer": 1,
+      "explain": "通知、签到、照片、证书要在活动当时留，补材料往往来不及。",
+      "relatedConceptId": "c09"
+    },
+    {
+      "id": "q11",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "接到处分决定书后，向学校提出申诉的期限是（ ）。",
+      "options": [
+        "3 日",
+        "10 日",
+        "30 日",
+        "6 个月"
+      ],
+      "answer": 1,
+      "explain": "手册写的是接到决定书之日起 10 日内。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q12",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "申诉期间，原处分决定（ ）。",
+      "options": [
+        "自动撤销",
+        "停止执行",
+        "不停止执行",
+        "由学生决定"
+      ],
+      "answer": 2,
+      "explain": "申诉不当然暂停执行；这是手册明确写的。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q13",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "以下哪项不是申诉书必须写的内容？",
+      "options": [
+        "个人信息",
+        "申诉事项与依据",
+        "具体要求和联系方式",
+        "辅导员对你的性格评价"
+      ],
+      "answer": 3,
+      "explain": "申诉书要写事实、依据、要求，不需要主观评价。",
+      "relatedConceptId": "c11"
+    },
+    {
+      "id": "q14",
+      "chapterId": "ch06",
+      "type": "single",
+      "question": "证据链最该按什么顺序整理？",
+      "options": [
+        "按文件大小",
+        "按时间顺序",
+        "按颜色",
+        "按心情"
+      ],
+      "answer": 1,
+      "explain": "时间顺序能还原事实经过，也方便复查。",
+      "relatedConceptId": "c11"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f01",
+      "chapterId": "ch01",
+      "front": "手册怎么查最快？",
+      "back": "先定位板块，再找条款、部门、时限、材料。"
+    },
+    {
+      "id": "f02",
+      "chapterId": "ch02",
+      "front": "注册没办会怎样？",
+      "back": "可能影响选课、考试、毕业；不是形式。"
+    },
+    {
+      "id": "f03",
+      "chapterId": "ch03",
+      "front": "缺勤的两种后果？",
+      "back": "扣平时分；严重时取消考试资格或按旷课处理。"
+    },
+    {
+      "id": "f04",
+      "chapterId": "ch04",
+      "front": "休学期满要做什么？",
+      "back": "按时申请复学；逾期可能按退学处理。"
+    },
+    {
+      "id": "f05",
+      "chapterId": "ch05",
+      "front": "八类预警记不住怎么办？",
+      "back": "按“学业、学籍、纪律、活动/诚信”四组记。"
+    },
+    {
+      "id": "f06",
+      "chapterId": "ch06",
+      "front": "申诉三个时限？",
+      "back": "10 日内提出；15 日内复查；不服再 15 日内向教育厅申诉。"
+    },
+    {
+      "id": "f07",
+      "chapterId": "ch06",
+      "front": "申诉期间处分停不停？",
+      "back": "不停止执行。"
+    }
+  ],
+  "claims": []
+}
